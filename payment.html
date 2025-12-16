@@ -1,0 +1,181 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>Payment</title>
+
+<style>
+/* ==== Payment Page Styling ==== */
+.payment-box {
+    max-width: 650px;
+    margin: 120px auto;
+    background: #0a0d22;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #1f2330;
+    color: white;
+}
+
+.payment-box h2 {
+    text-align: center;
+    color: #41aaff;
+}
+
+.summary {
+    background: #11152d;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.summary p {
+    margin: 5px 0;
+}
+
+.payment-method label {
+    display: block;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.payment-method select {
+    width: 100%;
+    padding: 12px;
+    background: #11152d;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    margin-top: 8px;
+}
+
+.confirm-btn {
+    width: 100%;
+    padding: 12px;
+    background: #41aaff;
+    border: none;
+    color: black;
+    font-weight: bold;
+    margin-top: 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.confirm-btn:hover {
+    background: #7ccaff;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h2>ZippDrive</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cars.html">Cars</a>
+        <button>Login</button>
+    </nav>
+</header>
+
+<!-- ===== PAYMENT SECTION ===== -->
+<div class="payment-box">
+    <h2>Payment Details</h2>
+
+    <!-- Booking Summary -->
+    <div class="summary">
+      <h3>Booking Summary</h3>
+        <p><b>Name:</b> <span id="name"></span></p>
+        <p><b>Email:</b> <span id="email"></span></p>
+        <p><b>Car:</b> <span id="car"></span></p>
+        <p><b>Pick-up Date:</b> <span id="pickup"></span></p>
+        <p><b>Return Date:</b> <span id="return"></span></p>
+        <p><b>Location:</b> <span id="location"></span></p>
+    </div>
+
+    <!-- Payment Method -->
+    <div class="payment-method">
+        <label>Select Payment Method</label>
+        <select required>
+            <option value="">Choose Method</option>
+            <option value="Debit Card">Debit Card</option>
+            <option value="Credit Card">Credit Card</option>
+            <option value="Online Banking">Online Banking</option>
+            <option value="Cash on Pick-up">Cash on Pick-up</option>
+        </select>
+    </div>
+
+    <button class="confirm-btn" onclick="confirmBooking()">Confirm Booking</button>
+</div>
+
+<script>
+// GET DATA FROM BOOKING PAGE
+const urlParams = new URLSearchParams(window.location.search);
+
+const bookingInfo = {
+    fullname: urlParams.get("fullname"),
+    email: urlParams.get("email"),
+    car: urlParams.get("car"),
+    pickup: urlParams.get("pickup"),
+    return: urlParams.get("return"),
+    location: urlParams.get("location")
+};
+
+// Show data on page
+document.getElementById("name").textContent = bookingInfo.fullname;
+document.getElementById("email").textContent = bookingInfo.email;
+document.getElementById("car").textContent = bookingInfo.car;
+document.getElementById("pickup").textContent = bookingInfo.pickup;
+document.getElementById("return").textContent = bookingInfo.return;
+document.getElementById("location").textContent = bookingInfo.location;
+
+// CONFIRM BOOKING FUNCTION
+function confirmBooking() {
+    const paymentMethod = document.querySelector("select").value;
+
+    if (paymentMethod === "") {
+        alert("Please select a payment method");
+        return;
+    }
+
+    const finalBooking = {
+        ...bookingInfo,
+        payment: paymentMethod,
+        bookingTime: new Date().toLocaleString()
+    };
+
+    // Save booking to localStorage
+    localStorage.setItem("latestBooking", JSON.stringify(finalBooking));
+
+    // Redirect to thank you page
+    window.location.href = "thankyou.html";
+}
+</script>
+
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>Website Creator</h3>
+            <p>Rubayet Khan Miku</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Company Contact</h3>
+            <p>Email: support@zippdrive.com</p>
+            <p>Phone: +6012-3456789</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Customer Service</h3>
+            <button class="cs-btn" onClick="window.location.href='support.html'">Chat Support</button>
+        </div>
+    </div>
+
+    <p class="footer-bottom">© 2025 ZippDrive Car Rentals. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

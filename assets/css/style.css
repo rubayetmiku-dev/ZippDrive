@@ -1,0 +1,198 @@
+@charset "utf-8";
+/* CSS Document */
+*{margin: 0;
+padding: 0;
+box-sizing: border-box
+}
+body{
+	background-color: #05060f;
+	color: white;
+	font-family: Arial, sans-serif;
+	min-height: 100vh;
+}
+header{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px 40px;
+}
+header h2{
+	font-size: 24px;
+}
+header nav a{
+	color: #b8b8b8;
+	margin-right: 20px;
+	text-decoration: none;
+	font-size: 16px;
+}
+header nav button{
+	padding: 8px 18px;
+	border: none;
+	border-radius: 8px;
+	cursor: pointer;
+	
+}
+#hero{
+	height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url('car-bg.jpg') center/cover no-repeat;
+    text-align: center;
+    padding: 20px;
+}
+#hero h1{
+	font-size: 46px;
+	line-height: 1.6;
+}
+#hero h1 span{
+	color: #4bc9ff;
+}
+#hero p{
+	margin-top: 10px;
+	color: #b8b8b8;
+	font-size: 18px;
+}
+#hero button{
+	padding: 12px 25px;
+	margin-top: 20px;
+	border: none;
+	border-radius: 10px;
+	cursor: pointer;
+}
+.neon-title {
+    font-size: 55px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #00eaff, #ff00f6, #00eaff);
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: glow 3s infinite linear;
+}
+@keyframes glow {
+    0% { text-shadow: 0 0 20px #00eaff; }
+    50% { text-shadow: 0 0 35px #ff00f6; }
+    100% { text-shadow: 0 0 20px #00eaff; }
+}
+
+.tagline {
+    color: white;
+    font-size: 18px;
+    margin-top: 10px;
+}
+.glow-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 35px;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #ff00f6, #00eaff);
+    box-shadow: 0 0 15px #ff00f6, 0 0 30px #00eaff;
+    transition: 0.3s ease;
+}
+
+.glow-btn:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 25px #ff00f6, 0 0 40px #00eaff;
+}
+.left-content {
+    width: 45%; 
+    padding-left: 30px;
+}
+.car-list {
+    margin-top: 40px;
+	max-width: 500px;
+}
+
+.car-card {
+    background:linear-gradient(135deg, #0a0d22, #14203b, #0a0d22);
+    color: #fff;
+    padding: 15px 20px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    font-size: 18px;
+    transition: 0.3s ease;
+    border: 1px solid #272735;
+}
+
+.car-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 12px #00eaff55;
+    border-color: #00eaff;
+}
+.right-visual {
+    position: absolute;
+    right: 40px;
+    top: 150px;
+}
+
+.car-visual {
+    width: 480px;
+    pointer-events: none;
+    user-select: none;
+    filter: drop-shadow(0 0 25px #00eaffaa);
+    animation: float 4s infinite ease-in-out;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+.footer {
+    background: #0b0d11;
+    padding: 50px 20px;
+    margin-top: 80px;
+    border-top: 1px solid #1f2330;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    width: 30%;
+    min-width: 200px;
+    margin-bottom: 25px;
+}
+
+.footer-section h3 {
+    color: #00eaff;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer-section p {
+    color: #d0d0d0;
+    margin: 4px 0;
+}
+
+.cs-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background: linear-gradient(90deg, #0077ff, #00eaff);
+    color: white;
+    transition: 0.3s ease;
+}
+
+.cs-btn:hover {
+    box-shadow: 0 0 12px #00eaff88;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    color: #888;
+    font-size: 14px;
+}
+

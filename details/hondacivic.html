@@ -1,0 +1,104 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Honda Civic - Car Details</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>
+.car-details {
+    max-width: 900px;
+    margin: 50px auto;
+    background: #0a0d22;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #1f2330;
+}
+
+.car-details img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.details-box h2 {
+    font-size: 28px;
+}
+
+.details-box p {
+    margin: 8px 0;
+    color: #cfcfcf;
+}
+
+.detail-label {
+    color: #00eaff;
+}
+
+.book-btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #ff00f6, #00eaff);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+}
+.book-btn:hover {
+    transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>ZippDrive</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cars.html">Cars</a>
+        <a href="support.html">Contact</a>
+        <button onClick="window.location.href='login.html'">Login</button>
+    </nav>
+</header>
+
+<div class="car-details">
+
+    <img src="../assets/image/cars/hondacivic.png" alt="Honda Civic">
+
+    <div class="details-box">
+      <h2>Honda Civic</h2>
+        <p><span class="detail-label">Price:</span> RM150 / day</p>
+        <p><span class="detail-label">Seats:4</span></p>
+        <p><span class="detail-label">Transmission:</span> Automatic</p>
+      <p><span class="detail-label">Fuel Type:</span> Petrol</p>
+        <p><span class="detail-label">Engine:</span> &nbsp; 5.0L Turbo</p>
+        <p><span class="detail-label">Pickup Location:</span> KL / Selangor</p>
+
+        <button class="book-btn" onclick="window.location.href='file:///H:/car_rentel/booking.html'">
+            Proceed to Booking
+        </button>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>Website Creator</h3>
+            <p>Rubayet Khan Miku</p>
+        </div>
+        <div class="footer-section">
+            <h3>Company Contact</h3>
+            <p>Email: support@zippdrive.com</p>
+            <p>Phone: +6012-3456789</p>
+        </div>
+        <div class="footer-section">
+            <h3>Customer Service</h3>
+            <button class="cs-btn">Chat Support</button>
+        </div>
+    </div>
+    <p class="footer-bottom">© 2025 ZippDrive Car Rentals. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

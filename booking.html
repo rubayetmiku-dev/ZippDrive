@@ -1,0 +1,140 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>Car Booking</title>
+
+<style>
+/* ==== Booking Form Styling (Inline to avoid CSS file change) ==== */
+.booking-container {
+    max-width: 600px;
+    background: #0a0d22;
+    margin: 120px auto;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #1f2330;
+    color: white;
+}
+
+.booking-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #41aaff;
+}
+
+.booking-container label {
+    display: block;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.booking-container input,
+.booking-container select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 8px;
+    background: #11152d;
+    color: white;
+}
+
+.booking-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background: #41aaff;
+    border: none;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.booking-btn:hover {
+    background: #72c5ff;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h2>ZippDrive</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cars.html">Cars</a>
+        <a href="support.html">Contact</a>
+        <button onClick="window.location.href='login.html'">Login</button>
+    </nav>
+</header>
+
+<!-- ======== BOOKING FORM SECTION ======== -->
+<div class="booking-container">
+    <h2>Book Your Car</h2>
+
+    <form action="payment.html" method="GET">
+
+        <label>Your Full Name</label>
+        <input type="text" name="fullname" required placeholder="Enter your name">
+
+        <label>Your Email</label>
+        <input type="email" name="email" required placeholder="Enter your email">
+
+        <label>Car Selected</label>
+        <select name="car">
+            <option value="BMW X5">BMW X5</option>
+            <option value="Toyota Vios">Toyota Vios</option>
+            <option value="Honda Civic">Honda Civic</option>
+            <option value="Nissan GTR">Nissan GTR</option>
+			<option value="Alphard">Alphard</option>
+			<option value="Proton X50">Proton X50</option>
+        </select>
+
+        <label>Pick-up Date</label>
+        <input type="date" name="pickup" required>
+
+        <label>Return Date</label>
+        <input type="date" name="return" required>
+
+        <label>Pick-up Location</label>
+        <select name="location" required>
+            <option value="KLCC">KLCC</option>
+            <option value="Kuala Lumpur Airport">Kuala Lumpur Airport</option>
+            <option value="Johor Bahru">Johor Bahru</option>
+            <option value="Penang">Penang</option>
+        </select>
+
+        <button class="booking-btn">Proceed to Payment</button>
+    </form>
+
+</div>
+
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>Website Creator</h3>
+            <p>Rubayet Khan Miku</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Company Contact</h3>
+            <p>Email: support@zippdrive.com</p>
+            <p>Phone: +6012-3456789</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Customer Service</h3>
+            <button class="cs-btn" onClick="window.location.href='support.html'">Chat Support</button>
+        </div>
+    </div>
+
+    <p class="footer-bottom">© 2025 ZippDrive Car Rentals. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

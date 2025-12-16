@@ -1,0 +1,190 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Support</title>
+<link rel="stylesheet" href="assets/css/style.css">
+
+<style>
+/* ===== CHAT SUPPORT PAGE ===== */
+.chat-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 120px auto;
+    background: #0a0d22;
+    border: 1px solid #1f2330;
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+}
+
+.chat-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.chat-box {
+    width: 100%;
+    height: 350px;
+    background: #11152d;
+    padding: 15px;
+    border-radius: 10px;
+    overflow-y: auto;
+    border: 1px solid #1f2330;
+}
+
+.message {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 80%;
+}
+
+.user {
+    background: #41aaff;
+    color: black;
+    margin-left: auto;
+}
+
+.bot {
+    background: #1f2330;
+    color: white;
+    margin-right: auto;
+}
+
+.input-area {
+    display: flex;
+    margin-top: 15px;
+}
+
+#userInput {
+    flex: 1;
+    padding: 12px;
+    background: #11152d;
+    border: none;
+    border-radius: 8px;
+    color: white;
+}
+
+.send-btn {
+    padding: 12px 20px;
+    background: #41aaff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 10px;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>ZippDrive</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cars.html">Cars</a>
+        <a href="#">Location</a>
+        <a href="#">Contact</a>
+        <button onclick="window.location.href='login.html'">Login</button>
+    </nav>
+</header>
+
+<div class="chat-container">
+    <h2 class="chat-header">Customer Service Chat</h2>
+
+    <div class="chat-box" id="chatBox">
+        <div class="message bot">Hello! How can I help you today? 😊</div>
+    </div>
+
+    <div class="input-area">
+        <input type="text" id="userInput" placeholder="Type your message...">
+        <button class="send-btn" onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<script>
+function sendMessage() {
+    let input = document.getElementById("userInput");
+    let message = input.value.trim();
+    if (message === "") return;
+
+    // Add user message
+    addMessage(message, "user");
+
+    // Auto reply
+    setTimeout(() => {
+        botReply(message);
+    }, 700);
+
+    input.value = "";
+}
+
+function addMessage(text, type) {
+    let chatBox = document.getElementById("chatBox");
+
+    let msg = document.createElement("div");
+    msg.classList.add("message", type);
+    msg.innerText = text;
+
+    chatBox.appendChild(msg);
+    chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+function botReply(userText) {
+    let reply = "I'm not sure I understand. Could you repeat that?";
+
+    // SIMPLE AUTO RESPONSE AI
+    userText = userText.toLowerCase();
+
+    if (userText.includes("hello") || userText.includes("hi")) {
+        reply = "Hi! How can I assist you today? 😊";
+    } 
+    else if (userText.includes("price") || userText.includes("how much")) {
+        reply = "You can view all car prices on the Cars page.";
+    }
+    else if (userText.includes("book") || userText.includes("booking")) {
+        reply = "To book a car, go to Cars → Choose car → Book Now.";
+    }
+    else if (userText.includes("problem") || userText.includes("issue")) {
+        reply = "I’m here to help. What problem are you facing?";
+    }
+    else if (userText.includes("location")) {
+        reply = "We operate in Kuala Lumpur, Selangor & Johor Bahru.";
+    }
+    else if (userText.includes("thank")) {
+        reply = "You're welcome! 😊";
+    }
+
+    addMessage(reply, "bot");
+}
+</script>
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h3>Website Creator</h3>
+            <p>Rubayet Khan Miku</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Company Contact</h3>
+            <p>Email: support@zippdrive.com</p>
+            <p>Phone: +6012-3456789</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Customer Service</h3>
+            <button class="cs-btn" onclick="window.location.href='support.html'">Chat Support</button>
+        </div>
+
+    </div>
+
+    <p class="footer-bottom">© 2025 ZippDrive Car Rentals. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
