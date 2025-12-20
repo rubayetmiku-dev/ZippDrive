@@ -261,7 +261,30 @@ header nav button{
     .footer-section {
         width: 100%;
     }
+	.cars-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
 }
+
+.car-card {
+    width: 30%;
+    background: #0a0d22;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #1f2330;
+}
+
+.car-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+}
+
 
 
 
