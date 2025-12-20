@@ -141,6 +141,74 @@ header nav button{
     50% { transform: translateY(-12px); }
     100% { transform: translateY(0); }
 }
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav {
+        margin-top: 15px;
+    }
+
+    header nav a,
+    header nav button {
+        margin: 5px;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        height: auto;
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .neon-title {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .tagline {
+        font-size: 16px;
+    }
+
+    /* CAR IMAGE (RIGHT VISUAL) */
+    .right-visual {
+        position: static;
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    .car-visual {
+        width: 90%;
+        max-width: 320px;
+    }
+
+    /* CAR LIST */
+    .car-list {
+        max-width: 100%;
+        padding: 0 15px;
+    }
+
+    .car-card {
+        font-size: 16px;
+    }
+
+    /* FOOTER */
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+}
+
 .footer {
     background: #0b0d11;
     padding: 50px 20px;
@@ -195,4 +263,5 @@ header nav button{
     color: #888;
     font-size: 14px;
 }
+
 
