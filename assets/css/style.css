@@ -141,6 +141,60 @@ header nav button{
     50% { transform: translateY(-12px); }
     100% { transform: translateY(0); }
 }
+.footer {
+    background: #0b0d11;
+    padding: 50px 20px;
+    margin-top: 80px;
+    border-top: 1px solid #1f2330;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    width: 30%;
+    min-width: 200px;
+    margin-bottom: 25px;
+}
+
+.footer-section h3 {
+    color: #00eaff;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer-section p {
+    color: #d0d0d0;
+    margin: 4px 0;
+}
+
+.cs-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background: linear-gradient(90deg, #0077ff, #00eaff);
+    color: white;
+    transition: 0.3s ease;
+}
+
+.cs-btn:hover {
+    box-shadow: 0 0 12px #00eaff88;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    color: #888;
+    font-size: 14px;
+}
 /* =========================
    MOBILE RESPONSIVE
 ========================= */
@@ -209,59 +263,5 @@ header nav button{
     }
 }
 
-.footer {
-    background: #0b0d11;
-    padding: 50px 20px;
-    margin-top: 80px;
-    border-top: 1px solid #1f2330;
-}
-
-.footer-container {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    max-width: 1200px;
-    margin: auto;
-}
-
-.footer-section {
-    width: 30%;
-    min-width: 200px;
-    margin-bottom: 25px;
-}
-
-.footer-section h3 {
-    color: #00eaff;
-    font-size: 20px;
-    margin-bottom: 10px;
-}
-
-.footer-section p {
-    color: #d0d0d0;
-    margin: 4px 0;
-}
-
-.cs-btn {
-    padding: 10px 20px;
-    border: none;
-    border-radius: 10px;
-    font-size: 16px;
-    cursor: pointer;
-    background: linear-gradient(90deg, #0077ff, #00eaff);
-    color: white;
-    transition: 0.3s ease;
-}
-
-.cs-btn:hover {
-    box-shadow: 0 0 12px #00eaff88;
-    transform: translateY(-3px);
-}
-
-.footer-bottom {
-    text-align: center;
-    padding-top: 20px;
-    color: #888;
-    font-size: 14px;
-}
 
 
