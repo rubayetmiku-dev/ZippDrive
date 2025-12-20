@@ -284,6 +284,15 @@ header nav button{
 }
 
 }
+@media (max-width: 768px) {
+
+    .car-card {
+        width: 90%;
+    }
+
+}
+
+
 
 
 
